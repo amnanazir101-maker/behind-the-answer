@@ -1,0 +1,128 @@
+{
+ "answers": 37395,
+ "students": 20978,
+ "questions": 15,
+ "right": 25266,
+ "wrong": 12129,
+ "right_kind": {
+  "Correct": 74.8,
+  "Unclear": 23.5,
+  "Mistake": 1.7
+ },
+ "wrong_kind": {
+  "Correct": 1.5,
+  "Unclear": 37.8,
+  "Mistake": 60.7
+ },
+ "wrong_with_expected_mistake": {
+  "n": 11822,
+  "shows_it": 57.9,
+  "unclear": 36.6,
+  "another_mistake": 4.0,
+  "correct_reason": 1.5
+ },
+ "per_question": {
+  "31772": {
+   "n": 3912,
+   "right": 55,
+   "right_without_correct_reason": 24,
+   "wrong_without_visible_mistake": 35
+  },
+  "31774": {
+   "n": 3548,
+   "right": 76,
+   "right_without_correct_reason": 27,
+   "wrong_without_visible_mistake": 44
+  },
+  "31777": {
+   "n": 3265,
+   "right": 78,
+   "right_without_correct_reason": 9,
+   "wrong_without_visible_mistake": 62
+  },
+  "31778": {
+   "n": 3527,
+   "right": 61,
+   "right_without_correct_reason": 34,
+   "wrong_without_visible_mistake": 30
+  },
+  "32829": {
+   "n": 2734,
+   "right": 89,
+   "right_without_correct_reason": 8,
+   "wrong_without_visible_mistake": 36
+  },
+  "32833": {
+   "n": 2435,
+   "right": 57,
+   "right_without_correct_reason": 14,
+   "wrong_without_visible_mistake": 20
+  },
+  "32835": {
+   "n": 2805,
+   "right": 84,
+   "right_without_correct_reason": 43,
+   "wrong_without_visible_mistake": 39
+  },
+  "33471": {
+   "n": 1678,
+   "right": 73,
+   "right_without_correct_reason": 20,
+   "wrong_without_visible_mistake": 31
+  },
+  "33472": {
+   "n": 3133,
+   "right": 74,
+   "right_without_correct_reason": 39,
+   "wrong_without_visible_mistake": 42
+  },
+  "33474": {
+   "n": 2026,
+   "right": 21,
+   "right_without_correct_reason": 42,
+   "wrong_without_visible_mistake": 41
+  },
+  "76870": {
+   "n": 993,
+   "right": 53,
+   "right_without_correct_reason": 23,
+   "wrong_without_visible_mistake": 42
+  },
+  "89443": {
+   "n": 2469,
+   "right": 53,
+   "right_without_correct_reason": 49,
+   "wrong_without_visible_mistake": 52
+  },
+  "91695": {
+   "n": 2919,
+   "right": 75,
+   "right_without_correct_reason": 20,
+   "wrong_without_visible_mistake": 38
+  },
+  "104665": {
+   "n": 832,
+   "right": 84,
+   "right_without_correct_reason": 12,
+   "wrong_without_visible_mistake": 32
+  },
+  "109465": {
+   "n": 1119,
+   "right": 70,
+   "right_without_correct_reason": 23,
+   "wrong_without_visible_mistake": 59
+  }
+ },
+ "synthetic": 14368,
+ "rows": 51763,
+ "official_split": {
+  "test_rows": 5020,
+  "student_answered_same_question_in_train": 536,
+  "student_seen_in_train": 2843
+ },
+ "same_text_labelled_twice": {
+  "pairs": 442,
+  "agree": 95.9,
+  "kappa": 0.93
+ }
+}

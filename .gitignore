@@ -1,0 +1,19 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# build output and local copies
+dist/
+
+# large or rebuildable data (python -m reader.data, python -m reader.embed potion)
+data/raw/
+data/emb_*.npy
+models/prior_*.pkl
+
+# run logs and local documents
+results/*.log
+docs/*.pdf
+docs/*.docx
+.streamlit/secrets.toml
